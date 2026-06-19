@@ -15,6 +15,8 @@ Soares LS, **Gonçalves LT**, Guzmán-Rodriguez S, Bombarely A, Freitas LB. Refe
 
 ## Published
 
+Grapin MS, Aleman A, **Gonçalves LT**, Emery AH, Firneno TJ, Montooth KL, Meiklejohn CD, Moore EC, Larson EL. The complete genomes of two hybridizing field crickets, _Gryllus pennsylvanicus_ and _Gryllus firmus_. _Journal of Heredity_: esag051.
+
 Beaurepaire A, et al. (including **Gonçalves LT**). 2026. Advancing pollinator science: a new global and integrative research platform. _Advances in Pollinator Research_ 1: e188033.
 
 Pezzi PH, **Gonçalves LT**, Backes A, Giudicelli GC, Turchetto C, Bombarely A, Freitas LB. 2025. Genomic insights into the rapid diversification of _Petunia_ in a biodiversity hotspot in the South American grasslands. _Annals of Botany_ 137(5): 1335−1348.
