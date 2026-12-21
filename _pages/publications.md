@@ -17,15 +17,17 @@ Soares LS, **Gonçalves LT**, Guzmán-Rodriguez S, Bombarely A, Freitas LB. Refe
 
 ## Published
 
-Grapin MS, Aleman A, **Gonçalves LT**, Emery AH, Firneno TJ, Montooth KL, Meiklejohn CD, Moore EC, Larson EL. The complete genomes of two hybridizing field crickets, _Gryllus pennsylvanicus_ and _Gryllus firmus_. _Journal of Heredity_: esag051.
+Pezzi PH, **Gonçalves LT**, Backes A, Freitas LB, Pirro S, Latvis M. 2026. Draft Genome Assemblies for 36 Species of False Foxglove (_Agalinis_, Orobanchaceae). Biodiversity Genomes, November 10. [[Full text]](https://biodiversitygenomes.scholasticahq.com/article/173537-draft-genome-assemblies-for-36-species-of-false-foxglove-agalinis-orobanchaceae)
 
-Beaurepaire A, et al. (including **Gonçalves LT**). 2026. Advancing pollinator science: a new global and integrative research platform. _Advances in Pollinator Research_ 1: e188033.
+Grapin MS, Aleman A, **Gonçalves LT**, Emery AH, Firneno TJ, Montooth KL, Meiklejohn CD, Moore EC, Larson EL. The complete genomes of two hybridizing field crickets, _Gryllus pennsylvanicus_ and _Gryllus firmus_. _Journal of Heredity_: esag051. [[Full text]](https://doi.org/10.1093/jhered/esag051)
 
-Pezzi PH, **Gonçalves LT**, Backes A, Giudicelli GC, Turchetto C, Bombarely A, Freitas LB. 2025. Genomic insights into the rapid diversification of _Petunia_ in a biodiversity hotspot in the South American grasslands. _Annals of Botany_ 137(5): 1335−1348.
+Beaurepaire A, et al. (including **Gonçalves LT**). 2026. Advancing pollinator science: a new global and integrative research platform. _Advances in Pollinator Research_ 1: e188033. [[Full text]](https://doi.org/10.3897/apr.1.188033)
+
+Pezzi PH, **Gonçalves LT**, Backes A, Giudicelli GC, Turchetto C, Bombarely A, Freitas LB. 2025. Genomic insights into the rapid diversification of _Petunia_ in a biodiversity hotspot in the South American grasslands. _Annals of Botany_ 137(5): 1335−1348. [[Full text]](https://doi.org/10.1093/aob/mcaf329)
 
 Backes A\*, **Gonçalves LT\***, Pezzi PH, Freitas LB. 2025. Phylogenomics reveals taxonomic challenges in _Calibrachoa_ (Solanaceae) and sheds light on the origins of cultivated million bells. _Molecular Phylogenetics and Evolution_ 211: 108405. <small>\*These authors contributed equally to this work</small>. [[PDF]](http://leonardotgoncalves.github.io/files/2025_Backes_et_al.pdf)
 
-**Gonçalves LT**, Pezzi PH, Deprá M, Françoso E. 2025. Mitonuclear coevolution in bumblebees (_Bombus_): genomic signatures and its role in climatic niche adaptation. _Genome Biology and Evolution_ 17(7): evaf123. [[PDF]](https://doi.org/10.1093/gbe/evaf123)
+**Gonçalves LT**, Pezzi PH, Deprá M, Françoso E. 2025. Mitonuclear coevolution in bumblebees (_Bombus_): genomic signatures and its role in climatic niche adaptation. _Genome Biology and Evolution_ 17(7): evaf123. [[Full text]](https://doi.org/10.1093/gbe/evaf123)
 
 **Gonçalves LT**, Pezzi PH, Montagner FRG, Souza WV, Françoso E, Deprá M. 2025. The nuclear and mitochondrial genomes of the bellicose bumblebee (_Bombus bellicosus_, Hymenoptera: Apidae), a threatened pollinator in a changing South American landscape. _Genome_ 68. [[PDF]](http://leonardotgoncalves.github.io/files/2025_Goncalves_et_al.pdf)
 
